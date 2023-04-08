@@ -1,6 +1,6 @@
 # Welcome to the RasPiNet wiki!
 
-##### Author: GDCosmo
+Author: GDCosmo
 
 ## What is RasPiNet?
 This project began with the intention of building a Raspberry Pi based network sniffer. 
